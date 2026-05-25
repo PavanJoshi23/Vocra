@@ -1,0 +1,26 @@
+# Python / conda
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Local data
+backend/storage/*.db
+backend/storage/resumes/*
+!backend/storage/resumes/.gitkeep
+backend/storage/exports/*
+!backend/storage/exports/.gitkeep
+backend/storage/backups/*
+!backend/storage/backups/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp

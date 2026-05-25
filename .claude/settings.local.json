@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/pavanjoshi/**)",
+      "Read(//usr/**)",
+      "Bash(npm list *)",
+      "Bash(mkdir -p ~/.claude/commands)",
+      "Bash(cp -r \"/home/pavanjoshi/Pavan Joshi/vibecoding/PathForge/.claude/commands/\"* ~/.claude/commands/)",
+      "Bash(rm -rf \"/home/pavanjoshi/Pavan Joshi/vibecoding/PathForge/.claude/commands\")",
+      "Bash(npm --version)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(d.get\\('type','commonjs'\\)\\)\")",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(conda run *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git commit *)",
+      "Bash(git subtree *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>&1 && ssh -T git@github.com 2>&1)",
+      "Bash(chmod 700 ~/.ssh)",
+      "Bash(ssh-keyscan -t ed25519 github.com)",
+      "Bash(gh auth *)",
+      "Bash(curl -s https://api.github.com/repos/PavanJoshi23/PathForge-backend/commits?per_page=5)",
+      "Bash(python3 -c \"import sys,json; commits=json.load\\(sys.stdin\\); [print\\(c['sha'][:7], c['commit']['message'][:70]\\) for c in commits]\")",
+      "Bash(curl -s https://api.github.com/repos/PavanJoshi23/PathForge-frontend/commits?per_page=5)",
+      "Bash(git branch *)",
+      "Bash(rm -rf \"/home/pavanjoshi/Pavan Joshi/vibecoding/PathForge/.git\")",
+      "Bash(python -m pytest tests/test_dashboard_api.py -x -q)"
+    ],
+    "additionalDirectories": [
+      "/home/pavanjoshi/.ssh",
+      "/home/pavanjoshi/Pavan Joshi/vibecoding/PathForge/.git"
+    ]
+  }
+}
