@@ -82,15 +82,15 @@
 
 ---
 
-## Phase 7 — Polish & Hardening
+## Phase 7 — Polish & Hardening ✅ COMPLETE
 
-- [ ] **7.1** Alembic migrations: replace `init_db()` create-all with proper migration chain
-- [ ] **7.2** SQLite FTS5 full-text search: replace ILIKE with FTS5 virtual table + triggers
-- [ ] **7.3** Dark mode: Tailwind `dark:` variants + Zustand theme store + toggle
-- [ ] **7.4** Export feature: `GET /api/applications/export?format=json|csv` + download button
-- [ ] **7.5** Mobile responsiveness: sidebar collapses, tables become cards at 375px
+- [x] **7.1** Alembic migrations: replace `init_db()` create-all with proper migration chain
+- [x] **7.2** SQLite FTS5 full-text search: replace ILIKE with FTS5 virtual table + triggers
+- [x] **7.3** Dark mode: CSS `.dark` class variables + Zustand theme store + sidebar toggle
+- [x] **7.4** Export feature: `GET /api/applications/export?format=json|csv` + download button
+- [x] **7.5** Mobile responsiveness: sidebar → bottom tab bar, tables → cards at mobile width
 
-**CHECKPOINT 7 (SHIP) — All features working, dark mode, mobile, exports, clean migrations**
+**CHECKPOINT 7 ✅ (SHIP) — All features working, dark mode, mobile, exports, clean migrations**
 
 ---
 
