@@ -1,4 +1,4 @@
-# PathForge
+# Vocra
 
 Local-first career assistant: job tracking, resume matching, and interview prep.
 
@@ -14,7 +14,7 @@ Create and activate the environment once:
 ```bash
 cd backend
 conda env create -f environment.yml
-conda activate pathforge
+conda activate vocra
 ```
 
 Update dependencies after `environment.yml` changes:
@@ -26,7 +26,7 @@ conda env update -f environment.yml --prune
 Run the API from the `backend` directory:
 
 ```bash
-conda activate pathforge
+conda activate vocra
 uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
@@ -41,7 +41,7 @@ chmod +x scripts/dev-backend.sh
 - Docs: http://127.0.0.1:8000/docs
 - Health: http://127.0.0.1:8000/api/health
 
-SQLite database file: `backend/storage/pathforge.db`
+SQLite database file: `backend/storage/vocra.db`
 
 ## Phase 1 status
 

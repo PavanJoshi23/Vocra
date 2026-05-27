@@ -1,4 +1,4 @@
-# PathForge — Implementation Plan
+# Vocra — Implementation Plan
 
 **Date:** 2026-05-25  
 **Approach:** Vertical slices — each task delivers one complete working path, not a horizontal layer.
@@ -96,7 +96,7 @@ npm install react-router-dom @tanstack/react-query axios zustand react-hook-form
 - shadcn/ui Button component renders correctly
 - JavaScript strict mode enabled in `tsconfig.json`
 
-**Verification:** Open browser at localhost:5173, see PathForge heading with a shadcn Button.
+**Verification:** Open browser at localhost:5173, see Vocra heading with a shadcn Button.
 
 ---
 

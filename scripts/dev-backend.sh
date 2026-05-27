@@ -6,12 +6,12 @@ BACKEND="$ROOT/backend"
 
 cd "$BACKEND"
 
-if ! conda env list | grep -qE '^pathforge\s'; then
-  echo "Creating conda env 'pathforge'..."
+if ! conda env list | grep -qE '^vocra\s'; then
+  echo "Creating conda env 'vocra'..."
   conda env create -f environment.yml
 fi
 
 eval "$(conda shell.bash hook)"
-conda activate pathforge
+conda activate vocra
 
 exec uvicorn app.main:app --reload --host 127.0.0.1 --port 8000

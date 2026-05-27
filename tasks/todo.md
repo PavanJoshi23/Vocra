@@ -1,4 +1,4 @@
-# PathForge — Task List
+# Vocra — Task List
 
 > See `tasks/plan.md` for full acceptance criteria, dependency graph, and architectural notes.
 
