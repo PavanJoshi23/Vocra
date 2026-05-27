@@ -60,7 +60,16 @@
       "Bash(ollama ps *)",
       "Bash(cp -r \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/scripts\" \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/backend/scripts\")",
       "Bash(cp -r \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/tasks\" \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/backend/tasks\")",
-      "Bash(git config *)"
+      "Bash(git config *)",
+      "Bash(lsof -ti:8000)",
+      "Bash(kill 6807 27491 27554)",
+      "Bash(xargs kill -9)",
+      "Bash(ollama list *)",
+      "Bash(ollama pull *)",
+      "Bash(sqlite3 \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/backend/storage/vocra.db\" \"DELETE FROM interview_preps WHERE application_id = 2; DELETE FROM ai_cache WHERE cache_key = 'interview_2'; SELECT changes\\(\\);\")",
+      "Bash(sqlite3 \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/backend/storage/vocra.db\" \".tables\")",
+      "Bash(sqlite3 \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/backend/storage/vocra.db\" \"DELETE FROM interview_prep WHERE application_id = 2; DELETE FROM ai_cache WHERE cache_key = 'interview_2'; SELECT 'done';\")",
+      "Bash(sqlite3 \"/home/pavanjoshi/Pavan Joshi/vibecoding/Vocra/backend/storage/vocra.db\" \"DELETE FROM interview_prep; DELETE FROM ai_cache WHERE cache_key LIKE 'interview_%'; SELECT 'cleared';\")"
     ],
     "additionalDirectories": [
       "/home/pavanjoshi/.ssh",
